@@ -1,0 +1,36 @@
+import { NgModule } from '@angular/core';
+
+import { RouterModule, Routes } from '@angular/router';
+
+import { InicioComponent } from './inicio/inicio.component';
+
+import { LoginComponent } from './login/login.component';
+ 
+const routes: Routes = [{path: 'inicio',component:InicioComponent},
+
+  {path: 'login', component: LoginComponent},
+
+  {path:'', redirectTo: '/inicio',pathMatch: 'full'}];
+ 
+@NgModule({
+
+  imports: [RouterModule.forRoot(routes)],
+
+  exports: [RouterModule]
+
+})
+
+export class AppRoutingModule { }
+
+ 
+<mat-toolbar color="primary">
+<span><img src="./assets/img/logo.png"></span>
+<span>LH Games</span>
+<span class="example-spacer"></span>
+<span>Login</span>
+</mat-toolbar>
+
+ 
+.example-spacer { flex: 1 1 auto; } span { padding: 10px; }
+img { height: 50px; width: 50px; }
+ 
